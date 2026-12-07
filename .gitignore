@@ -1,0 +1,15 @@
+/target
+/ui/target
+/dist
+/.native
+/.cargohome
+/.venv-build
+/.venv-ref
+/.pipcache
+/golden
+# reference harness scratch
+/refpkg/__pycache__
+__pycache__/
+*.py[cod]
+.DS_Store
+
